@@ -1,0 +1,17 @@
+LICENSE
+MANIFEST.in
+README.md
+requirements.txt
+setup.py
+social_magic.egg-info/PKG-INFO
+social_magic.egg-info/SOURCES.txt
+social_magic.egg-info/dependency_links.txt
+social_magic.egg-info/requires.txt
+social_magic.egg-info/top_level.txt
+socialmagic/__init__.py
+socialmagic/emojify.py
+socialmagic/fakebuster.py
+socialmagic/storygen.py
+tests/test_emojify.py
+tests/test_fakebuster.py
+tests/test_storygen.py
